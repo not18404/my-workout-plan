@@ -1,0 +1,152 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; color: #333; background-color: #fdf2f8; margin: 0; padding: 10px; }
+    .container { max-width: 600px; margin: auto; }
+    .card { background: white; border-radius: 15px; padding: 18px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    h1 { color: #db2777; text-align: center; font-size: 24px; margin-bottom: 5px; }
+    h2 { color: #be185d; font-size: 18px; margin-top: 0; border-bottom: 2px solid #fce7f3; padding-bottom: 8px; margin-bottom: 12px; }
+    
+    .target-box { background: #db2777; color: white; padding: 15px; border-radius: 12px; text-align: center; margin-bottom: 20px; }
+    .target-val { font-size: 22px; font-weight: bold; }
+
+    .meal-row { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px dashed #f9a8d4; }
+    .meal-time { font-weight: bold; color: #db2777; font-size: 13px; }
+    .meal-desc { font-size: 14px; margin-top: 3px; }
+    .meal-macro { font-size: 11px; color: #666; font-weight: bold; }
+
+    .day-header { background: #be185d; color: white; padding: 8px 12px; border-radius: 8px 8px 0 0; font-weight: bold; font-size: 14px; margin-top: 15px; display: flex; justify-content: space-between; }
+    .day-body { border: 1px solid #be185d; border-top: none; border-radius: 0 0 8px 8px; padding: 10px; background: #fff; margin-bottom: 10px; }
+    .day-meal { font-size: 13px; margin-bottom: 8px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+    .m-val { color: #db2777; font-weight: bold; font-size: 11px; }
+
+    .swap-item { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px solid #fff5f7; font-size: 13px; }
+    .swap-label { font-weight: 500; }
+
+    .footer { text-align: center; font-size: 11px; color: #9aa0a6; margin-top: 30px; padding-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+    <h1>🌸 Weight Loss Plan (Detailed)</h1>
+    <p style="text-align:center; font-size:13px; color:#666;">หญิง 161cm / 70kg | พลังงานเป้าหมายต่อวัน</p>
+
+    <div class="target-box">
+        <div class="target-val">1,200 - 1,300 kcal</div>
+        <div style="font-size: 12px; margin-top: 5px;">P: 85g | C: 130g | F: 40g</div>
+    </div>
+
+    <!-- ส่วนของว่างประจำวันที่ต้องกิน -->
+    <div class="card" style="background: #fff5f7;">
+        <h2>🍎 มื้อว่างประจำวัน (กินทุกวัน)</h2>
+        <div style="font-size: 13px;">
+            <b>สาย (10:00):</b> แอปเปิ้ล/ฝรั่ง 1 ผล <span class="m-val">(60 kcal | C: 15g)</span><br>
+            <b>บ่าย (16:30):</b> นม High Protein 1 กล่อง <span class="m-val">(150 kcal | P: 25g | C: 5g)</span><br>
+            <small>*ยอดรวมมื้อว่างหลัก: 210 kcal (รวมในแผน 7 วันแล้ว)*</small>
+        </div>
+    </div>
+
+    <!-- ใหม่! รายการมื้อว่างทางเลือก (เพิ่มความหลากหลาย) -->
+    <div class="card">
+        <h2>🔄 รายการมื้อว่างทางเลือก (Swap Options)</h2>
+        <p style="font-size: 11px; color: #666; margin-bottom: 10px;">*ใช้สลับเปลี่ยนแทนมื้อว่างเดิมได้เลย (เลือกเพียง 1 อย่างต่อมื้อ)*</p>
+        
+        <div style="margin-bottom: 15px;">
+            <div style="font-weight: bold; font-size: 13px; color: #db2777; margin-bottom: 5px;">ทางเลือกมื้อสาย (ผลไม้/เน้นกากใย)</div>
+            <div class="swap-item"><span class="swap-label">แก้วมังกรครึ่งลูก</span> <span class="m-val">60 kcal</span></div>
+            <div class="swap-item"><span class="swap-label">ชมพู่ 2-3 ลูก</span> <span class="m-val">50 kcal</span></div>
+            <div class="swap-item"><span class="swap-label">ถั่วแระญี่ปุ่น 1 ถ้วยเล็ก</span> <span class="m-val">100 kcal</span></div>
+            <div class="swap-item"><span class="swap-label">อัลมอนด์ 10-12 เม็ด</span> <span class="m-val">80 kcal</span></div>
+        </div>
+
+        <div>
+            <div style="font-weight: bold; font-size: 13px; color: #db2777; margin-bottom: 5px;">ทางเลือกมื้อบ่าย (เน้นโปรตีน/คุมหิว)</div>
+            <div class="swap-item"><span class="swap-label">กรีกโยเกิร์ต 0% Fat (1 ถ้วย)</span> <span class="m-val">90 kcal / P: 15g</span></div>
+            <div class="swap-item"><span class="swap-label">ไข่ต้ม 1 ฟอง (เฉพาะไข่ขาว 2 ฟอง)</span> <span class="m-val">75 kcal / P: 7g</span></div>
+            <div class="swap-item"><span class="swap-label">นมถั่วเหลือง (หวานน้อย/ไม่ใส่น้ำตาล)</span> <span class="m-val">100 kcal / P: 8g</span></div>
+            <div class="swap-item"><span class="swap-label">เจลลี่บุก 0 แคลอรี่ (แก้หิวของหวาน)</span> <span class="m-val">0-10 kcal</span></div>
+        </div>
+    </div>
+
+    <!-- Section: แผน 7 วัน เมนูไทยยอดฮิต -->
+    <div class="card">
+        <h2>📅 รายละเอียดแผนการกิน 7 วัน</h2>
+
+        <!-- Day 1 -->
+        <div class="day-header"><span>DAY 1: กะเพราไก่</span> <span>~1,230 kcal</span></div>
+        <div class="day-body">
+            <div class="day-meal"><b>เช้า:</b> ไข่ต้ม 2 + โฮลวีต 1 <span class="m-val">(220 kcal | P:17 | C:15)</span></div>
+            <div class="day-meal"><b>กลางวัน:</b> กะเพราอกไก่ + ไข่ดาวน้ำ <span class="m-val">(450 kcal | P:30 | C:45)</span></div>
+            <div class="day-meal" style="border:none;"><b>เย็น:</b> แกงจืดเต้าหู้หมูสับ <span class="m-val">(350 kcal | P:15 | C:10)</span></div>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="day-header"><span>DAY 2: เมนูเส้น/สุกี้</span> <span>~1,210 kcal</span></div>
+        <div class="day-body">
+            <div class="day-meal"><b>เช้า:</b> แซนวิชทูน่าโฮลวีต <span class="m-val">(250 kcal | P:15 | C:25)</span></div>
+            <div class="day-meal"><b>กลางวัน:</b> ก๋วยเตี๋ยวน้ำใสเส้นหมี่ <span class="m-val">(350 kcal | P:15 | C:45)</span></div>
+            <div class="day-meal" style="border:none;"><b>เย็น:</b> สุกี้น้ำไก่ (ไม่ใส่น้ำจิ้มเยอะ) <span class="m-val">(400 kcal | P:30 | C:20)</span></div>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="day-header"><span>DAY 3: ข้าวมันไก่/ส้มตำ</span> <span>~1,260 kcal</span></div>
+        <div class="day-body">
+            <div class="day-meal"><b>เช้า:</b> โจ๊กหมูสับ (ไม่ใส่เครื่องใน) <span class="m-val">(250 kcal | P:12 | C:35)</span></div>
+            <div class="day-meal"><b>กลางวัน:</b> ข้าวมันไก่ (อกไม่หนัง ข้าวปกติ) <span class="m-val">(500 kcal | P:25 | C:60)</span></div>
+            <div class="day-meal" style="border:none;"><b>เย็น:</b> ส้มตำไทย + ไก่ย่างไม่หนัง <span class="m-val">(300 kcal | P:25 | C:15)</span></div>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="day-header"><span>DAY 4: ผัดผัก/ยำ</span> <span>~1,220 kcal</span></div>
+        <div class="day-body">
+            <div class="day-meal"><b>เช้า:</b> ไข่ตุ๋น 2 ฟอง + ข้าว 1 ทัพพี <span class="m-val">(260 kcal | P:16 | C:20)</span></div>
+            <div class="day-meal"><b>กลางวัน:</b> ข้าว 1.5 ทัพพี + ผัดผักรวมไก่ <span class="m-val">(400 kcal | P:20 | C:40)</span></div>
+            <div class="day-meal" style="border:none;"><b>เย็น:</b> ยำวุ้นเส้นรวมมิตร <span class="m-val">(350 kcal | P:25 | C:20)</span></div>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="day-header"><span>DAY 5: ต้มยำ/ปลาเผา</span> <span>~1,240 kcal</span></div>
+        <div class="day-body">
+            <div class="day-meal"><b>เช้า:</b> ไข่ดาวน้ำ 2 + ข้าว 1 ทัพพี <span class="m-val">(280 kcal | P:16 | C:20)</span></div>
+            <div class="day-meal"><b>กลางวัน:</b> ข้าว 1.5 + ต้มยำกุ้งน้ำใส <span class="m-val">(400 kcal | P:25 | C:40)</span></div>
+            <div class="day-meal" style="border:none;"><b>เย็น:</b> เมี่ยงปลาเผา (เน้นผัก ไม่เน้นเส้น) <span class="m-val">(350 kcal | P:35 | C:10)</span></div>
+        </div>
+
+        <!-- Day 6 -->
+        <div class="day-header"><span>DAY 6: ข้าวผัด/เกาเหลา</span> <span>~1,280 kcal</span></div>
+        <div class="day-body">
+            <div class="day-meal"><b>เช้า:</b> นมโปรตีนสูง + ขนมปัง 1 <span class="m-val">(230 kcal | P:28 | C:20)</span></div>
+            <div class="day-meal"><b>กลางวัน:</b> ข้าวผัดไก่ (น้ำมันน้อย) <span class="m-val">(500 kcal | P:20 | C:65)</span></div>
+            <div class="day-meal" style="border:none;"><b>เย็น:</b> เกาเหลาเลือดหมู + ข้าว 0.5 ทัพพี <span class="m-val">(340 kcal | P:25 | C:15)</span></div>
+        </div>
+
+        <!-- Day 7 -->
+        <div class="day-header"><span>DAY 7: แกงส้ม/ลาบ</span> <span>~1,250 kcal</span></div>
+        <div class="day-body">
+            <div class="day-meal"><b>เช้า:</b> ไข่คน 2 ฟอง + สลัดผัก <span class="m-val">(240 kcal | P:14 | C:5)</span></div>
+            <div class="day-meal"><b>กลางวัน:</b> ข้าว 1.5 + แกงส้มชะอมไข่ <span class="m-val">(450 kcal | P:20 | C:45)</span></div>
+            <div class="day-meal" style="border:none;"><b>เย็น:</b> ลาบไก่/หมูสับ + ผักสดเยอะๆ <span class="m-val">(350 kcal | P:30 | C:10)</span></div>
+        </div>
+    </div>
+
+    <!-- Section: กฎเหล็ก -->
+    <div class="card">
+        <h2>⚠️ กฎสำคัญสำหรับการลดน้ำหนัก</h2>
+        <div style="font-size: 13px;">
+            1. <b>การนอน:</b> พยายามงีบกลางวันหรือนอนให้เร็วขึ้น เพราะ 4.5 ชม. น้อยเกินไปสำหรับการลดน้ำหนัก<br>
+            2. <b>ดื่มน้ำ:</b> 1 แก้วใหญ่ทุกครั้งที่หิว จะช่วยคุมความหิวในวันที่ยาวนานได้<br>
+            3. <b>การขยับตัว:</b> เดินให้ได้วันละ 6,000-8,000 ก้าว เพื่อช่วยเผาผลาญแทนการออกกำลังกาย
+        </div>
+    </div>
+
+    <div class="footer">
+        "วินัยในการกิน คือกุญแจสำคัญ"<br>
+        อัปเดตล่าสุด: 07/04/2026
+    </div>
+
+</div>
+</body>
+</html>

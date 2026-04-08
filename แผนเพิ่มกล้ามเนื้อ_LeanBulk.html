@@ -1,0 +1,368 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; color: #333; background-color: #f0f2f5; margin: 0; padding: 10px; }
+    .container { max-width: 600px; margin: auto; }
+    .card { background: white; border-radius: 15px; padding: 18px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    h1 { color: #1a73e8; text-align: center; font-size: 26px; margin-bottom: 5px; }
+    h2 { color: #202124; font-size: 18px; margin-top: 0; border-bottom: 2px solid #e8f0fe; padding-bottom: 8px; margin-bottom: 12px; }
+    
+    .plan-header { background: #1a73e8; color: white; padding: 10px 15px; border-radius: 10px 10px 0 0; font-weight: bold; display: flex; justify-content: space-between; }
+    .plan-body { border: 2px solid #1a73e8; border-top: none; border-radius: 0 0 10px 10px; padding: 12px; background: #fff; margin-bottom: 15px; }
+    
+    .meal-row { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px dashed #ddd; }
+    .meal-time { font-weight: bold; color: #1a73e8; font-size: 13px; }
+    .meal-desc { font-size: 14px; margin-top: 3px; }
+    .meal-macro { font-size: 11px; color: #5f6368; font-weight: bold; }
+
+    .swap-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .swap-table th { text-align: left; padding: 8px; background: #f8f9fa; color: #1a73e8; }
+    .swap-table td { padding: 8px; border-bottom: 1px solid #eee; }
+
+    .tag { padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: bold; color: white; margin-right: 5px; }
+    .tag-c { background: #e67e22; }
+    .tag-p { background: #27ae60; }
+    .tag-k { background: #9b59b6; }
+    
+    .footer { text-align: center; font-size: 11px; color: #9aa0a6; margin-top: 30px; padding-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+    <h1>🚀 Ultimate Muscle Guide</h1>
+    <p style="text-align:center; font-size:13px; color:#666;">สำหรับน้ำหนัก 62kg | เป้าหมาย <b>"เพิ่มแรงยก"</b> และกล้ามเนื้อ</p>
+
+    <!-- Section: Daily Nutrient Targets -->
+    <div class="card" style="background: #e8f0fe; border-top: 5px solid #1a73e8; text-align: center;">
+        <h2>📊 เป้าหมายสารอาหารรายวัน (Daily Targets)</h2>
+        <div style="display: flex; justify-content: space-around; margin-top: 10px;">
+            <div>
+                <div style="font-size: 20px; font-weight: bold; color: #1a73e8;">~2,700</div>
+                <div style="font-size: 12px; color: #5f6368;">Calories (kcal)</div>
+            </div>
+            <div>
+                <div style="font-size: 20px; font-weight: bold; color: #e67e22;">300g+</div>
+                <div style="font-size: 12px; color: #5f6368;">Carbs</div>
+            </div>
+            <div>
+                <div style="font-size: 20px; font-weight: bold; color: #27ae60;">130g+</div>
+                <div style="font-size: 12px; color: #5f6368;">Protein</div>
+            </div>
+        </div>
+        <p style="font-size: 11px; color: #d32f2f; margin-top: 10px; font-weight: bold;">"หัวใจสำคัญคือ Carbs ห้ามขาด เพื่อให้มีแรงยกและป้องกันกล้ามเนื้อสลาย"</p>
+    </div>
+
+    <!-- Section 1: รูปแบบมื้ออาหารแนะนำพร้อมแคลอรี่ (Plans A-F) -->
+    <div class="card">
+        <h2>📅 รูปแบบมื้ออาหารแนะนำ (Plans A-F) พร้อมแคลอรี่</h2>
+
+        <!-- Plan A -->
+        <div class="plan-header">
+            <span>PLAN A: เน้นสร้างกล้ามเนื้อดีที่สุด</span>
+            <span>~2,700 kcal</span>
+        </div>
+        <div class="plan-body">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ข้าวสวย 3 ทัพพี + อกไก่ + ไข่ต้ม 2 ฟอง</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 60g</span> <span class="tag tag-p">P: 45g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">พาสต้า (เส้นสุก 200g + ไก่ 120g)</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 70g</span> <span class="tag tag-p">P: 40g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc"><b>กล้วยหอม 2 ลูก + ขนมปัง 1 แผ่น</b></div>
+                <div class="meal-macro"><span class="tag tag-k">350 kcal</span> <span class="tag tag-c">C: 65g</span> <span class="tag tag-p">P: 6g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">ข้าวสวย 3-4 ทัพพี + ปลา/ไก่ + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 70g</span> <span class="tag tag-p">P: 55g</span></div>
+            </div>
+        </div>
+
+        <!-- Plan B -->
+        <div class="plan-header" style="background:#34a853;">
+            <span>PLAN B: ฉบับพึ่งพา 7-11</span>
+            <span>~2,650 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#34a853;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ข้าวกล่องเซเว่น (กะเพราไก่) + อกไก่นุ่ม + ไข่ต้ม 2 ฟอง</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 55g</span> <span class="tag tag-p">P: 48g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">ข้าวกล่องเซเว่น + นม High Protein 1 ขวด</div>
+                <div class="meal-macro"><span class="tag tag-k">700 kcal</span> <span class="tag tag-c">C: 60g</span> <span class="tag tag-p">P: 45g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">กล้วยหอม 2 ลูก (มีขายใน 7-11)</div>
+                <div class="meal-macro"><span class="tag tag-k">300 kcal</span> <span class="tag tag-c">C: 50g</span> <span class="tag tag-p">P: 2g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">เบอร์เกอร์ไก่/ปลา + อกไก่นุ่ม + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">900 kcal</span> <span class="tag tag-c">C: 45g</span> <span class="tag tag-p">P: 55g</span></div>
+            </div>
+        </div>
+
+        <!-- Plan C -->
+        <div class="plan-header" style="background:#e67e22;">
+            <span>PLAN C: อาหารตามสั่ง/นอกบ้าน</span>
+            <span>~2,750 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#e67e22;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ข้าวราดแกง 2 อย่าง + ไข่ดาว 2 ฟอง + ข้าวพิเศษ</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 65g</span> <span class="tag tag-p">P: 35g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">ก๋วยเตี๋ยว (พิเศษเส้น) + สั่งไก่สับแยก + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 70g</span> <span class="tag tag-p">P: 50g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">น้ำผลไม้ปั่น + แซนวิช 1 คู่</div>
+                <div class="meal-macro"><span class="tag tag-k">400 kcal</span> <span class="tag tag-c">C: 60g</span> <span class="tag tag-p">P: 8g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">ข้าวผัด/ข้าวกะเพรา (พิเศษข้าว) + ไข่ดาว 2 + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 75g</span> <span class="tag tag-p">P: 55g</span></div>
+            </div>
+        </div>
+
+        <!-- Plan D -->
+        <div class="plan-header" style="background:#d32f2f;">
+            <span>PLAN D: สายอาหารญี่ปุ่น</span>
+            <span>~2,700 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#d32f2f;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ข้าวหน้าหมูทอด/เนื้อ (Katsudon) + ซุปมิโซะ + ไข่ออนเซ็น 2</div>
+                <div class="meal-macro"><span class="tag tag-k">850 kcal</span> <span class="tag tag-c">C: 70g</span> <span class="tag tag-p">P: 35g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">ข้าวปั้นซูชิ/โอนิกิริ 3 ชิ้นใหญ่ + ไก่คาราอาเกะ + นมถั่วเหลือง</div>
+                <div class="meal-macro"><span class="tag tag-k">700 kcal</span> <span class="tag tag-c">C: 65g</span> <span class="tag tag-p">P: 30g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">กล้วยหอม 2 ลูก หรือ โดรายากิ 1 ชิ้น</div>
+                <div class="meal-macro"><span class="tag tag-k">350 kcal</span> <span class="tag tag-c">C: 55g</span> <span class="tag tag-p">P: 4g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">ข้าวสวยพิเศษ + แซลมอนย่างเกลือ + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 80g</span> <span class="tag tag-p">P: 55g</span></div>
+            </div>
+        </div>
+
+        <!-- Plan E -->
+        <div class="plan-header" style="background:#3f51b5;">
+            <span>PLAN E: สายสเต็กและเบอร์เกอร์</span>
+            <span>~2,800 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#3f51b5;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">สเต็กอกไก่คู่ + มันบด 2 ถ้วย + สลัด</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 55g</span> <span class="tag tag-p">P: 50g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">เบอร์เกอร์เนื้อ/ไก่ (Double Patty) + นม 1 แก้ว</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 60g</span> <span class="tag tag-p">P: 40g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">แซนวิชแฮมชีส 1 คู่ + กล้วยหอม 1 ลูก</div>
+                <div class="meal-macro"><span class="tag tag-k">450 kcal</span> <span class="tag tag-c">C: 50g</span> <span class="tag tag-p">P: 10g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">พาสต้าอกไก่สับจานใหญ่ + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 85g</span> <span class="tag tag-p">P: 60g</span></div>
+            </div>
+        </div>
+
+        <!-- Plan F -->
+        <div class="plan-header" style="background:#8bc34a;">
+            <span>PLAN F: สำหรับคนรักเส้น</span>
+            <span>~2,650 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#8bc34a;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ก๋วยเตี๋ยว (พิเศษเส้น 2 ก้อน) + ลูกชิ้น + ไข่ต้ม</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 70g</span> <span class="tag tag-p">P: 30g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">ราดหน้า/ผัดซีอิ๊ว (สั่งพิเศษเส้น/พิเศษไก่) + นมถั่วเหลือง</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 65g</span> <span class="tag tag-p">P: 35g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">กล้วยหอม 2 ลูก + น้ำผลไม้ 1 แก้ว</div>
+                <div class="meal-macro"><span class="tag tag-k">350 kcal</span> <span class="tag tag-c">C: 60g</span> <span class="tag tag-p">P: 2g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">บะหมี่กึ่งสำเร็จรูป 2 ซอง (ใส่ไข่ 2 + อกไก่) + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 80g</span> <span class="tag tag-p">P: 60g</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 1.1: แผนการกินเพิ่มเติมพร้อมข้อมูลแคลอรี่ (Plans G-I) -->
+    <div class="card">
+        <h2>📅 แผนการกินเพิ่มเติม (Plans G-I) พร้อมแคลอรี่</h2>
+        <p style="font-size: 11px; color: #666; margin-bottom: 15px;">*แสดงพลังงาน (kcal) แยกตามมื้ออาหารเพื่อความแม่นยำ*</p>
+
+        <!-- Plan G -->
+        <div class="plan-header" style="background:#ff5722;">
+            <span>PLAN G: ข้าวแกง Selection (High Cal)</span>
+            <span>~2,750 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#ff5722;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ข้าวสวย 3 ทัพพี + แกงเผ็ด/พะแนงไก่ (เน้นเนื้อ) + ไข่ต้ม 2 ฟอง</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 65g</span> <span class="tag tag-p">P: 40g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">ข้าวสวย 3 ทัพพี + ผัดพริกแกงหมู/ไก่ + นมโปรตีนสูง 1 ขวด</div>
+                <div class="meal-macro"><span class="tag tag-k">700 kcal</span> <span class="tag tag-c">C: 65g</span> <span class="tag tag-p">P: 45g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">กล้วยหอม 2 ลูก + อัลมอนด์ 1 กำมือ</div>
+                <div class="meal-macro"><span class="tag tag-k">350 kcal</span> <span class="tag tag-c">C: 50g</span> <span class="tag tag-p">P: 6g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">ข้าวสวย 4 ทัพพี + หมูทอดกระเทียม (ไม่มันมาก) + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">900 kcal</span> <span class="tag tag-c">C: 85g</span> <span class="tag tag-p">P: 60g</span></div>
+            </div>
+        </div>
+
+        <!-- Plan H -->
+        <div class="plan-header" style="background:#795548;">
+            <span>PLAN H: ส้มตำไก่ย่าง (ฉบับเพิ่มกล้าม)</span>
+            <span>~2,700 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#795548;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ข้าวเหนียว 2 ห่อ + ไก่ย่าง 2 สะโพก + ส้มตำ</div>
+                <div class="meal-macro"><span class="tag tag-k">850 kcal</span> <span class="tag tag-c">C: 70g</span> <span class="tag tag-p">P: 50g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">ข้าวสวย 3 ทัพพี + ลาบไก่/หมูสับ + ไข่ต้ม 2 + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 60g</span> <span class="tag tag-p">P: 65g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">น้ำผลไม้ปั่นใส่น้ำผึ้ง + แซนวิช 1 คู่</div>
+                <div class="meal-macro"><span class="tag tag-k">300 kcal</span> <span class="tag tag-c">C: 60g</span> <span class="tag tag-p">P: 8g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">ข้าวสวย 4 ทัพพี + คอหมูย่าง (เลือกส่วนเนื้อ) + ไข่ดาว 2</div>
+                <div class="meal-macro"><span class="tag tag-k">800 kcal</span> <span class="tag tag-c">C: 80g</span> <span class="tag tag-p">P: 45g</span></div>
+            </div>
+        </div>
+
+        <!-- Plan I -->
+        <div class="plan-header" style="background:#ffc107; color: #333;">
+            <span>PLAN I: มื้อไข่และอาหารเช้าจัดเต็ม</span>
+            <span>~2,800 kcal</span>
+        </div>
+        <div class="plan-body" style="border-color:#ffc107;">
+            <div class="meal-row">
+                <div class="meal-time">12:00 | มื้อแรก</div>
+                <div class="meal-desc">ไข่คน 4 ฟอง + ขนมปังโฮลวีต 3 แผ่น + ทูน่า 1 ป๋องเล็ก</div>
+                <div class="meal-macro"><span class="tag tag-k">850 kcal</span> <span class="tag tag-c">C: 50g</span> <span class="tag tag-p">P: 55g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">15:00 | มื้อหลัก</div>
+                <div class="meal-desc">ข้าวสวย 3 ทัพพี + สันนอกหมูย่าง + ผัดผัก + เวย์ 1 สกู๊ป</div>
+                <div class="meal-macro"><span class="tag tag-k">750 kcal</span> <span class="tag tag-c">C: 62g</span> <span class="tag tag-p">P: 55g</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="meal-time">18:00 | ก่อนซ้อม</div>
+                <div class="meal-desc">กล้วยหอม 2 ลูก + โยเกิร์ต 1 ถ้วย</div>
+                <div class="meal-macro"><span class="tag tag-k">300 kcal</span> <span class="tag tag-c">C: 55g</span> <span class="tag tag-p">P: 10g</span></div>
+            </div>
+            <div class="meal-row" style="border:none;">
+                <div class="meal-time">21:30 | หลังซ้อม</div>
+                <div class="meal-desc">พาสต้าเส้นสุก 250g + ซอสเนื้อสับ/ไก่สับ + นม 1 แก้ว</div>
+                <div class="meal-macro"><span class="tag tag-k">900 kcal</span> <span class="tag tag-c">C: 90g</span> <span class="tag tag-p">P: 50g</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ส่วนตาราง Swap และ อาหารไทย (คงไว้เหมือนเดิม) -->
+    <div class="card">
+        <h2>🔄 ตารางแลกเปลี่ยนอาหาร (Substitution List)</h2>
+        <table class="swap-table">
+            <tr><th>หมวดหมู่</th><th>รายการ</th><th>ปริมาณ</th><th>สารอาหาร</th></tr>
+            <tr><td rowspan="4"><b>Carbs</b><br>(ให้พลังงาน)</td><td>ข้าวสวย/ข้าวขาว</td><td>1 ทัพพี (60g)</td><td>C: 18g | P: 2g</td></tr>
+            <tr><td>ข้าวไรซ์เบอร์รี่</td><td>1 ทัพพี (60g)</td><td>C: 17g | P: 2g</td></tr>
+            <tr><td>เส้นพาสต้าสุก</td><td>100g</td><td>C: 30g | P: 5g</td></tr>
+            <tr><td>ขนมปังโฮลวีต</td><td>1 แผ่น</td><td>C: 14g | P: 3g</td></tr>
+            <tr style="border-top: 2px solid #eee;">
+                <td rowspan="5"><b>Protein</b><br>(สร้างกล้าม)</td><td>อกไก่สุก</td><td>100g</td><td>C: 0g | P: 31g</td></tr>
+                <td>ปลากะพงสุก</td><td>100g</td><td>C: 0g | P: 22g</td></tr>
+                <td>ทูน่า (ป๋องเล็ก)</td><td>1 ป๋อง (85g)</td><td>C: 0g | P: 13g</td></tr>
+                <td>ทูน่า (ป๋องใหญ่)</td><td>1 ป๋อง (130g)</td><td>C: 0g | P: 26g</td></tr>
+                <td>ไข่ไก่ (เบอร์ 2)</td><td>1 ฟอง</td><td>C: 0g | P: 7g</td></tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>🍲 ข้อมูลโภชนาการอาหารไทยยอดฮิต</h2>
+        <p style="font-size:11px; color:#666; margin-bottom:10px;">*ค่าประมาณสำหรับจานปกติ (อาหารตามสั่ง)</p>
+        <table class="swap-table">
+            <tr><th>เมนูอาหารไทย</th><th>แคลอรี่</th><th>Carbs</th><th>Protein</th></tr>
+            <tr><td>ข้าวกะเพราไก่/หมู + ไข่ดาว</td><td><span class="tag tag-k">550-600</span></td><td>65g</td><td>25-30g</td></tr>
+            <tr><td>ข้าวผัดไก่/หมู</td><td><span class="tag tag-k">500-600</span></td><td>70g</td><td>20g</td></tr>
+            <tr><td>ข้าวหมูแดง/หมูกรอบ</td><td><span class="tag tag-k">550-650</span></td><td>70g</td><td>20-25g</td></tr>
+            <tr><td>ข้าวมันไก่ (ไม่หนัง)</td><td><span class="tag tag-k">500-550</span></td><td>60g</td><td>20-25g</td></tr>
+            <tr><td>ก๋วยเตี๋ยวเส้นเล็ก/ใหญ่ น้ำใส</td><td><span class="tag tag-k">300-350</span></td><td>40-50g</td><td>15g</td></tr>
+            <tr><td>ผัดไทยกุ้งสด</td><td><span class="tag tag-k">500-600</span></td><td>75g</td><td>15-20g</td></tr>
+        </table>
+    </div>
+
+    <div class="card" style="background:#fff9c4; border-left: 5px solid #fbc02d;">
+        <h2>💡 กฎเหล็ก "เพิ่มแรงยก"</h2>
+        <ul style="font-size:13px; padding-left:20px; margin:0;">
+            <li><b>งดคาร์ดิโอ (วิ่ง/เดินเร็ว):</b> เก็บพลังงานไว้สร้างกล้ามเนื้อ 100%</li>
+            <li><b>พุงและห่วงยาง:</b> จะเล็กลงเองเมื่อกล้ามเนื้อ อก หลัง และไหล่ ของคุณใหญ่ขึ้น</li>
+            <li><b>น้ำตาลก่อนซ้อม:</b> กล้วยหอมคือแหล่งพลังงานที่ดีที่สุด ห้ามลืมกิน!</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        อัปเดตล่าสุด: 07/04/2026 | Focus: Build Muscle Only
+    </div>
+
+</div>
+</body>
+</html>
